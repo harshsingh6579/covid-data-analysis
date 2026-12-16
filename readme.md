@@ -18,7 +18,7 @@ This repository analyzes three COVID-19 datasets (`covid.csv`, `covid_grouped.cs
 
 * **Data Manipulation:** `pandas`
 
-* **Interactive Visualizations & Maps:** `plotly` (`plotly.express`, `plotly.graph_objs`, `plotl![...]yImages/figure_factory`)
+* **Interactive Visualizations & Maps:** `plotly` (`plotly.express`, `plotly.graph_objs`, `plotly.figure_factory`)
 
 * **Static Image Export:** `kaleido` (using a persistent sync server for stable high-DPI PNG exports)
 
